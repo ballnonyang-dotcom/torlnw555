@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: dark-lighthouse-online
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATA_DIR
+        value: ./data
+    # แผนฟรีไม่มีดิสก์ถาวร เซฟจะหายเมื่อเซิร์ฟเวอร์รีสตาร์ต
+    # ถ้าอัปเป็นแผน Starter ขึ้นไป ให้เปลี่ยน plan เป็น starter, ตั้ง DATA_DIR เป็น /data
+    # แล้วเปิดส่วนด้านล่างนี้:
+    # disk:
+    #   name: game-data
+    #   mountPath: /data
+    #   sizeGB: 1

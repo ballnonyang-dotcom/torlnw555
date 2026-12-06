@@ -1,0 +1,17 @@
+{
+  "name": "dark-lighthouse-online",
+  "version": "1.0.0",
+  "description": "ห้วงประภาคารมืด — เว็บ MMORPG ออนไลน์ (Node.js + WebSocket)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "ws": "^8.23.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
